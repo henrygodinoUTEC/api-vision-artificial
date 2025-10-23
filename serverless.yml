@@ -7,7 +7,7 @@ provider:
   memorySize: 1024
   timeout: 20
   iam:
-    role: arn:aws:iam::644784025806:role/LabRole
+    role: arn:aws:iam::237169263389:role/LabRole
 
 functions:
   listar:
